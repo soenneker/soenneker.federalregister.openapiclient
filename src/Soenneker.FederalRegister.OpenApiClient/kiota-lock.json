@@ -2,7 +2,7 @@
   "descriptionHash": "9F34918F8601E594A489021F79906AD85F37E92CEE2C3DAE90B85962C6D1680750D2AE4EAC8F17FB03C6AABE46D0AD87512C0E4CE24083A0D621B760C777F8C3",
   "descriptionLocation": "../../openapi.fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.38.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "FederalRegisterOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.FederalRegister.OpenApiClient",
